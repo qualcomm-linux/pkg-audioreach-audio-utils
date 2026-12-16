@@ -1,4 +1,4 @@
-audioreach-audio-utils (1.1.3-0qli1~) UNRELEASED; urgency=medium
+audioreach-audio-utils (1.1.3-0qli1) forky; urgency=medium
 
   [ GitHub Service Bot ]
   * New upstream release 1.1.3
@@ -9,7 +9,7 @@ audioreach-audio-utils (1.1.3-0qli1~) UNRELEASED; urgency=medium
   [ Lukas Märdian ]
   * d/copyright: Update for upstream relicensing to BSD-3-Clause.
 
- -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Wed, 16 Dec 2026 10:56:39 +0100
+ -- Debusine Action Bot <noreply@bot.invalid>  Wed, 16 Dec 2026 10:31:34 +0000
 
 audioreach-audio-utils (1.0.1-0qli1) forky; urgency=medium
 
