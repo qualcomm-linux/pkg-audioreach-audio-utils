@@ -1,8 +1,8 @@
 audioreach-audio-utils (1.1.3-0qli1~bpo13+1~) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * Rebuild for trixie.
 
- -- Debusine Action Bot <noreply@bot.invalid>  Mon, 21 Sep 2026 10:17:28 +0000
+ -- Lukas Märdian <lukas.maerdian@oss.qualcomm.com>  Wed, 16 Dec 2026 11:39:05 +0100
 
 audioreach-audio-utils (1.1.3-0qli1) forky; urgency=medium
 
