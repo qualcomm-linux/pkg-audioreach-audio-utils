@@ -14,10 +14,10 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  *
- *Changes from Qualcomm Innovation Center are provided under the following license:
+ *Changes from Qualcomm Technologies, Inc. are provided under the following license:
  *
- *Copyright (c) 2023-2024 Qualcomm Innovation Center, Inc. All rights reserved.
- *SPDX-License-Identifier: BSD-3-Clause-Clear
+ *Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ *SPDX-License-Identifier: BSD-3-Clause
  */
 
 #define LOG_TAG "audio_route"
@@ -200,9 +200,14 @@ static struct mixer_path *path_get_by_name(struct audio_route *ar,
 {
     unsigned int i;
 
-    for (i = 0; i < ar->num_mixer_paths; i++)
-        if (strcmp(ar->mixer_path[i].name, name) == 0)
-            return &ar->mixer_path[i];
+    for (i = 0; i < ar->num_mixer_paths; i++) {
+        if (ar->mixer_path[i].name != NULL) {
+            if (strcmp(ar->mixer_path[i].name, name) == 0)
+                return &ar->mixer_path[i];
+        } else {
+            ALOGE("mixer_path[%d].name is null", i);
+        }
+    }
 
     return NULL;
 }
